@@ -7,7 +7,7 @@ A console-based flight ticket reservation system written in C#.
 The goal of this project is to apply object-oriented programming principles in a real-world scenario.
 
 ## Current Status
-🚧 In progress — expected to be completed in approximately 1 month.
+In progress — expected to be completed in approximately 1 month.
 
 ## Implemented Features
 - Basic project structure
